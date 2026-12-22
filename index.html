@@ -179,7 +179,7 @@
 .flagship p { color: var(--on-dark-dim); margin: 16px 0 26px; max-width: 44ch; }
 .flagship .go { margin-top: auto; }
 
-.lab-stack { display: grid; gap: 26px; grid-template-rows: 1fr 1fr; }
+.lab-stack { display: grid; gap: 26px; grid-template-rows: auto 1fr 1fr; }
 .lab-tile {
   position: relative;
   background: var(--ink-2);
@@ -204,6 +204,8 @@
 @keyframes pulse { 70%,100% { box-shadow: 0 0 0 9px rgba(0,162,86,0); } }
 .lab-tile h4 { font-size: 1.7rem; margin: 16px 0 8px; color: var(--cream); position: relative; z-index: 2; }
 .lab-tile p { color: var(--on-dark-dim); font-size: 0.96rem; margin: 0; position: relative; z-index: 2; }
+.lab-tile .url { display: block; font-family: "Oswald", sans-serif; letter-spacing: 0.12em; color: var(--green); font-size: 0.9rem; margin: -2px 0 10px; position: relative; z-index: 2; }
+.lab-tile .go { align-self: flex-start; margin-top: 22px; position: relative; z-index: 2; }
 .lab-tile .lab-mark {
   position: absolute; right: -34px; bottom: -34px; width: 190px;
   opacity: 0.07; pointer-events: none; z-index: 1;
@@ -310,6 +312,7 @@
     <a href="#about">About</a>
     <a href="#portfolio">Portfolio</a>
     <a href="#values">Values</a>
+    <a href="https://extrachair.app" target="_blank" rel="noopener noreferrer">Extra Chair ↗</a>
     <a href="https://lifespool.app" target="_blank" rel="noopener noreferrer" class="nav-cta">Lifespool ↗</a>
   </div>
   <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span></button>
@@ -399,6 +402,17 @@
         </div>
       </article>
       <div class="lab-stack">
+        <article class="lab-tile product-tile reveal">
+          <span class="corner"></span>
+          <img class="lab-mark" src="assets/Onebloodlabslogo-removebg-preview.svg" alt="">
+          <div>
+            <span class="status">Now live</span>
+            <h4>Extra Chair</h4>
+            <span class="url">extrachair.app</span>
+            <p>One cheerful link for the whole family: flights, airport pickups, who sleeps where, and who's on dessert. No app to download, no password for Grandma.</p>
+          </div>
+          <a href="https://extrachair.app" target="_blank" rel="noopener noreferrer" class="btn btn-green go">Start planning <span class="arrow">↗</span></a>
+        </article>
         <article class="lab-tile reveal">
           <span class="corner"></span>
           <img class="lab-mark" src="assets/Onebloodlabslogo-removebg-preview.svg" alt="">
@@ -473,11 +487,13 @@
       <div class="foot-col">
         <h5>Products</h5>
         <a href="https://lifespool.app" target="_blank" rel="noopener noreferrer">Lifespool ↗</a>
+        <a href="https://extrachair.app" target="_blank" rel="noopener noreferrer">Extra Chair ↗</a>
       </div>
       <div class="foot-col">
         <h5>Legal</h5>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
+        <a href="mailto:support@onebloodlabs.com">Support: support@onebloodlabs.com</a>
       </div>
     </div>
     <div class="footer-bottom">
